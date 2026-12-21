@@ -17,7 +17,7 @@ const REFRESH_TOKEN = process.env.REFRESH_TOKEN || "";
 const IW_USERAGENT =
   process.env.IW_USERAGENT ||
   "Name=iWant; Version=26.12.10-1; Platform=web; OSVersion=159.0.0.0 Model=chrome; BuildType=release Environment=production";
-const DEVICE_ID = process.env.DEVICE_ID || "1663061165143048238 ";
+const DEVICE_ID = process.env.DEVICE_ID || "";
 
 // Upstash Redis REST persistence & admin endpoint
 const UPSTASH_URL = (process.env.UPSTASH_REDIS_REST_URL || "").replace(/\/+$/, "");
