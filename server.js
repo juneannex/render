@@ -6,7 +6,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const HOST = process.env.IP || "0.0.0.0";
 
-const COUNTRY_CODE = process.env.COUNTRY_CODE || "US";
+const COUNTRY_CODE = process.env.COUNTRY_CODE || "";
 const REFRESH_URL =
   process.env.REFRESH_URL ||
   "https://api.iwanttfc.com/identity/api/iam/refresh?api-version=1.2";
