@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: mpd-proxy
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: COUNTRY_CODE
+        value: SG
+      - key: PROXY_ACCESS_KEY
+        generateValue: true
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: DEVICE_ID
+        sync: false
+      - key: REFRESH_TOKEN
+        sync: false
+      # AUTH_TOKEN and IW_USERAGENT are optional: set in the Render dashboard if needed.
